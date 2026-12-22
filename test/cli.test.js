@@ -141,7 +141,7 @@ describe('runShoppingCart', () => {
     const products = makeProducts()
     const { output, text } = makeCollector()
     const prompter = scriptedPrompter([
-      'help', '', 'cart', '1', '1', 'quit'
+      'help', '', 'cart', '1', '1', 'cart', 'quit'
     ])
 
     const result = await runShoppingCart({ products, output, prompter })

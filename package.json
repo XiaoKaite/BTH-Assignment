@@ -1,5 +1,5 @@
 {
-  "name": "bth012-a1-part-a",
+  "name": "bth012-shopping-cart",
   "version": "1.0.0",
   "description": "A testable command line shopping cart for BTH012 Assignment 1",
   "main": "src/index.js",
@@ -11,19 +11,15 @@
     "test:watch": "vitest",
     "lint": "eslint ."
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/pobengtsson/bth012-a1-part-a.git"
-  },
   "keywords": [
-    "bth012"
+    "bth012",
+    "nodejs",
+    "shopping-cart"
   ],
-  "author": "Per-Olof Bengtsson",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/pobengtsson/bth012-a1-part-a/issues"
+  "engines": {
+    "node": ">=20"
   },
-  "homepage": "https://github.com/pobengtsson/bth012-a1-part-a#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/eslint-plugin": "^1.6.26",
