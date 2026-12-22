@@ -1,9 +1,13 @@
-# Use the official Node.js 23 image from Amazon ECR Public Gallery
 FROM public.ecr.aws/docker/library/node:23
 
 WORKDIR /app
 
-# Update the below line, so that it uses the https url to your git repo on github
-RUN git clone https://github.com/pobengtsson/bth012-a1-part-a.git .
+# This image copies the submitted checkout, rather than cloning a repository at
+# build time. That keeps the build self-contained and independent of GitHub
+# credentials or a particular repository URL.
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --ignore-scripts
+
+COPY src ./src
 
 ENTRYPOINT ["node", "src/index.js"]
